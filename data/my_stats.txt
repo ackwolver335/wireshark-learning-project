@@ -1,0 +1,15 @@
+My Wireshark Stats
+==================
+
+Packets Captured: 7,043
+Time: 85 seconds
+HTTP Requests: 3
+DNS Lookups: 39
+Problems Found: 36 retransmissions
+Ping Success: 100%
+
+What I Found:
+- DNS is super fast!
+- Some packets got lost
+- HTTP shows everything
+- HTTPS is encrypted

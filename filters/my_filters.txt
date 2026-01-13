@@ -1,0 +1,10 @@
+Filters I Used
+==============
+
+http                    # Websites
+dns                     # Lookups
+tcp.port == 443         # HTTPS
+icmp                    # Ping
+tcp.analysis.retransmission  # Problems
+
+ip.addr == 192.168.0.103     # My traffic (change this!)
